@@ -2,10 +2,39 @@ export type ProjectScreenshot = { file: string; caption: string; portrait?: bool
 export type PortfolioProject = {
   id: string; name: string; subtitle: string; category: string; description: string;
   features: string[]; tags: string; screenshots: ProjectScreenshot[];
-  live?: string; repo?: string; privateRepo?: boolean;
+  docs?: { url: string; label: string }; live?: string; repo?: string; privateRepo?: boolean;
+  install?: { url: string; label: string };
   download?: { file: string; label: string; size: string; url?: string };
 };
 export const projects: PortfolioProject[] = [
+  {
+    id: "islam-space-orchestrator",
+    name: "AI Code Repair Team",
+    subtitle: "Seven agents that find, fix and test your code · Islam Space Orchestrator",
+    category: "Developer Tools · Multi-Agent AI",
+    description: "Most AI tools ask you to trust their code. This one shows its evidence. Seven specialised agents review a project for bugs, security holes and slow code, then write the fixes. The app checks the code before and after, shows every changed line, and saves nothing without your approval. On a small demo shop with planted bugs, one run raised the grade from 25 to 100 for less than one cent. This is my independent edition of an idea that began as a school team project.",
+    features: [
+      "Seven agents with separate jobs: logic, security, speed, structure, repair, tests, and a final judge",
+      "Safe saving: exact preview, explicit approval, restore point, and undo",
+      "Runs the project's own tests in a locked Docker container with no internet",
+      "One engine, four ways to use it: terminal, web dashboard, CI, and VS Code",
+      "Published on PyPI, with more than 190 automated tests",
+      "Full documentation in three languages, with automated tests that keep its commands in step with the code"
+    ],
+    tags: "Python · FastAPI · Textual · Tree-sitter · Docker · SQLite · Multi-agent AI",
+    screenshots: [
+      { file: "islam-space/agents-live.jpg", caption: "Agents at work — four reviewers read the code at the same time and report to the orchestrator." },
+      { file: "islam-space/report.jpg", caption: "The report — five files fixed, and the grade went from 25 to 100." },
+      { file: "islam-space/documentation.jpg", caption: "Documentation home — real bugs the agents found, each one beside its fix." },
+      { file: "islam-space/changes.jpg", caption: "Every changed line — a hard-coded admin password and weak password storage are replaced." },
+      { file: "islam-space/save-preview.jpg", caption: "Nothing is saved without approval — the exact files and line counts come first." },
+      { file: "islam-space/terminal.jpg", caption: "The same system in the terminal — choose a project, check that AI is on, and start." },
+      { file: "islam-space/project-map.jpg", caption: "Project map of the system's own source — what depends on a file, and what a change could affect." }
+    ],
+    docs: { url: "https://eng-islam-mohamed.github.io/islam-space-orchestrator/", label: "37 pages in English, French, and Arabic" },
+    repo: "https://github.com/eng-Islam-Mohamed/islam-space-orchestrator",
+    install: { url: "https://pypi.org/project/islam-space-orchestrator/", label: "pip install islam-space-orchestrator" }
+  },
   {
     id: "pandas-pink-store",
     name: "Panda’s Pink Store",

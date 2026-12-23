@@ -39,8 +39,10 @@ const SoftwareProjects: React.FC = () => {
       <h3>Features</h3><br /><ul>{project.features.map(feature => <li key={feature}><p>{feature}</p></li>)}</ul>
       <p><b>Built with:</b> {project.tags}</p><br />
       <ul className="project-links">
+        {project.docs && <li><a href={project.docs.url} target="_blank" rel="noreferrer">[Documentation] — {project.docs.label}</a></li>}
         {project.live && <li><a href={project.live} target="_blank" rel="noreferrer">[Live Website] — {project.name}</a></li>}
         {project.repo && <li><a href={project.repo} target="_blank" rel="noreferrer">[GitHub] — {project.privateRepo ? 'Private repository' : 'Source code'}</a></li>}
+        {project.install && <li><a href={project.install.url} target="_blank" rel="noreferrer">[PyPI] — {project.install.label}</a></li>}
         {project.download && <li><a href={project.download.url || '/os/downloads/' + project.download.file} download={project.download.url ? undefined : project.download.file} target={project.download.url ? '_blank' : '_self'} rel={project.download.url ? 'noreferrer' : undefined}>[Android APK] — {project.download.label} ({project.download.size})</a></li>}
       </ul>
     </section>)}
