@@ -36,6 +36,78 @@ export const projects: PortfolioProject[] = [
     install: { url: "https://pypi.org/project/islam-space-orchestrator/", label: "pip install islam-space-orchestrator" }
   },
   {
+    id: "3d-dress-boutique",
+    name: "3D Dress Boutique",
+    subtitle: "An online shop where clothes move like real fabric · Concept for Nihad Mode",
+    category: "Web · 3D E-commerce",
+    description: "Product photos are flat. Here, seven pieces hang from a rail in the clouds and swing when you push them. Open one and it turns in front of a mirror that shows its back, then changes colour, shows which sizes are left, and goes to the basket. I designed it as a concept for Nihad Mode, a women's clothing shop in Birtouta, Algeria. The pieces, prices and stock are samples, and the order form sends nothing.",
+    features: [
+      "Clothes cut from flat patterns and simulated as cloth, then packed into one 3.5 MB page",
+      "A rail that swings live, and a mirror that shows the back of every piece",
+      "Colours, sizes, stock, basket, and a cash-on-delivery form for 58 wilayas",
+      "French and Arabic with a right-to-left layout, on phone and computer"
+    ],
+    tags: "Three.js · WebGL · GLSL shaders · GSAP · JavaScript · Python · C",
+    screenshots: [
+      { file: "3d-dress-boutique/rail.jpg", caption: "The shop — seven pieces on a rail in the clouds, in front of the shop's name." },
+      { file: "3d-dress-boutique/mirror.jpg", caption: "One piece up close — the mirror shows its back, and the label holds colours, sizes and price." },
+      { file: "3d-dress-boutique/basket.jpg", caption: "The basket — the picture shows the colour that was chosen." },
+      { file: "3d-dress-boutique/arabic.jpg", caption: "The same shop in Arabic, laid out from right to left." }
+    ],
+    live: "https://3d-dress-boutique.vercel.app/",
+    repo: "https://github.com/eng-Islam-Mohamed/3d-dress-boutique",
+    privateRepo: true
+  },
+  {
+    id: "3d-menswear-runway",
+    name: "3D Menswear Runway",
+    subtitle: "Outfits walk out of a wall of 1,320 shoe boxes · Concept for San Lorenzo 92",
+    category: "Web · 3D E-commerce",
+    description: "The shop's name is built from 1,320 shoe boxes. Scroll once and the wall opens: mannequins walk out one after another, and the boxes build a new scene around each outfit. An outfit can come apart into its sewing pattern, change colour and sew itself back together. I designed it as a concept for San Lorenzo 92, a menswear shop in Aïn Beïda, Algeria. The pieces, prices and stock are samples, and the order form sends nothing.",
+    features: [
+      "1,320 moving boxes that become a wall, a corridor, a tunnel and a map",
+      "Outfits that open into their pattern pieces, and a sneaker that opens into sole, upper, tongue and laces",
+      "A map of Algeria made of boxes: choose one of 58 wilayas and the order travels there",
+      "French and Arabic with a right-to-left layout, on phone and computer"
+    ],
+    tags: "Three.js · WebGL · GLSL shaders · GSAP · JavaScript · Python · C",
+    screenshots: [
+      { file: "3d-menswear-runway/runway.jpg", caption: "The runway — the next outfit walks in while the boxes build a corridor." },
+      { file: "3d-menswear-runway/box-wall.jpg", caption: "The first screen — the shop's name, written with shoe boxes." },
+      { file: "3d-menswear-runway/pattern.jpg", caption: "One outfit as its sewing pattern — every piece it is made of." },
+      { file: "3d-menswear-runway/sneaker.jpg", caption: "The sneaker taken apart — sole, upper, tongue and laces." },
+      { file: "3d-menswear-runway/delivery.jpg", caption: "Delivery — the box leaves Aïn Beïda and lands in the chosen wilaya." }
+    ],
+    live: "https://3d-menswear-runway.vercel.app/",
+    repo: "https://github.com/eng-Islam-Mohamed/3d-menswear-runway",
+    privateRepo: true
+  },
+  {
+    id: "3d-cafe-galaxy",
+    name: "3D Café Galaxy",
+    subtitle: "A café menu where every treat is a planet · Concept for Venato House",
+    category: "Web · 3D Restaurant Experience",
+    description: "It starts with a cup of coffee that you can stir. Scroll and the cup becomes a galaxy with five planets from the menu: iced latte, gelato, chocolate fondant, tiramisu and mojito. The last stop is the café itself, on its own small planet, where the lights come on at night. I designed it as a concept for Venato House, a café and restaurant in Bab Ezzouar, Algiers. The menu and prices are samples, and the reservation form sends nothing.",
+    features: [
+      "Live fluid simulation: stir the coffee and the name swirls, then flows back into place",
+      "Hold a button to pour the sauce, and it runs down the gelato",
+      "An hour slider that changes the light and says whether the café is open",
+      "Table and event reservation that writes the message for the café",
+      "French and Arabic with a right-to-left layout, on phone and computer"
+    ],
+    tags: "Three.js · WebGL · GLSL shaders · GSAP · JavaScript · Python · C",
+    screenshots: [
+      { file: "3d-cafe-galaxy/galaxy.jpg", caption: "The cup becomes a galaxy — a gold vein leads to five planets from the menu." },
+      { file: "3d-cafe-galaxy/stir.jpg", caption: "The first screen — the name is cream on coffee, and the mouse stirs it." },
+      { file: "3d-cafe-galaxy/gelato.jpg", caption: "Gelato — choose the flavour, then pour the sauce yourself." },
+      { file: "3d-cafe-galaxy/tiramisu.jpg", caption: "Tiramisu — one slice taken out shows every layer." },
+      { file: "3d-cafe-galaxy/cafe.jpg", caption: "The café on its own planet at nine in the evening — the lights are on." }
+    ],
+    live: "https://3d-cafe-galaxy.vercel.app/",
+    repo: "https://github.com/eng-Islam-Mohamed/3d-cafe-galaxy",
+    privateRepo: true
+  },
+  {
     id: "pandas-pink-store",
     name: "Panda’s Pink Store",
     subtitle: "Custom Sticker Storefront",
