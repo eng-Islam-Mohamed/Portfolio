@@ -62,6 +62,32 @@ export const projects: PortfolioProject[] = [
     repo: "https://github.com/eng-Islam-Mohamed/air-writing"
   },
   {
+    id: "asciilive-rust",
+    name: "AsciiLive in Rust",
+    subtitle: "An ASCII wallpaper app for Windows, rebuilt to need 29 MB of memory instead of 769 MB",
+    category: "Windows · Systems Programming",
+    description: "AsciiLive draws moving wallpapers with nothing but text characters. The original app runs every wallpaper in a browser engine, which takes a lot of memory for something that sits behind your icons. I rebuilt the Windows app in Rust with its own drawing engine, so the wallpapers need no browser. On my PC with two monitors, the same wallpaper went from 769 MB to 29 MB, and from eight processes to one. All 118 wallpapers of the original run without changes. The original AsciiLive, its wallpapers and its gallery are by Samet Azak (CC BY-NC-SA 4.0).",
+    features: [
+      "About 26 times less memory: 29 MB instead of 769 MB in the same test",
+      "One process instead of eight, no work for the graphics chip instead of about 37 %, and a 6 MB download instead of 55 MB",
+      "Only the characters that changed are drawn again, straight into the window behind the icons",
+      "A small stand-in for the browser runs the original scripts, also 3D scenes and videos, which need more memory",
+      "Rests while windows cover the desktop: 0 % processor time",
+      "The price of the change: the processor now draws the picture and uses 34–39 % of one core instead of 24 %"
+    ],
+    tags: "Rust · Win32 · GDI · Direct3D 11 · Media Foundation · Chakra · QuickJS · WebView2",
+    screenshots: [
+      { file: "asciilive-rust/cherry-blossom.jpg", caption: "Cherry blossom — a moving wallpaper made only of characters, drawn by the Rust version." },
+      { file: "asciilive-rust/memory.jpg", caption: "Before and after — the same wallpaper and settings, measured on my PC with two monitors." },
+      { file: "asciilive-rust/two-monitors.jpg", caption: "Two monitors, two wallpapers, one process." },
+      { file: "asciilive-rust/characters.jpg", caption: "Up close — every colour and shadow is a letter or a sign, with its own glow." },
+      { file: "asciilive-rust/neon-city.jpg", caption: "Neon city — a flight between the houses, calculated and drawn without a browser." },
+      { file: "asciilive-rust/gallery.jpg", caption: "The gallery of the original app — it works with the Rust version as it is." }
+    ],
+    docs: { url: "https://github.com/eng-Islam-Mohamed/AsciiLive/blob/feat/rust-native-host/rust/README.md", label: "How it works, all numbers, and the limits" },
+    repo: "https://github.com/eng-Islam-Mohamed/AsciiLive/tree/feat/rust-native-host"
+  },
+  {
     id: "3d-dress-boutique",
     name: "3D Dress Boutique",
     subtitle: "An online shop where clothes move like real fabric · Concept for Nihad Mode",
