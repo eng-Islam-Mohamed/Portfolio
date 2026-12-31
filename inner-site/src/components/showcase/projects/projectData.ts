@@ -38,9 +38,9 @@ export const projects: PortfolioProject[] = [
   {
     id: "air-writing",
     name: "Air Writing",
-    subtitle: "Children learn English by writing in the air · Built for my father's classes",
+    subtitle: "Children learn English by writing in the air · Built for an English teacher",
     category: "Education · Computer Vision",
-    description: "My father teaches English to young pupils, and writing the same letters on paper again and again is boring at that age. So here they stand up, raise one finger and write in the air. An ordinary webcam follows the hand and draws the line on the ruled lines my father uses in class. Then the program checks every letter: the good ones turn green, and it says what is wrong with the others. The same hand plays the thirteen classroom games he made: close two fingers on a word, carry it, and let it go. Try it in your browser. There is nothing to install, and the camera picture never leaves your device.",
+    description: "For young pupils, writing the same letters on paper again and again is boring. So here they stand up, raise one finger and write in the air. An ordinary webcam follows the hand and draws the line on the ruled lines the teacher uses in class. Then the program checks every letter: the good ones turn green, and it says what is wrong with the others. The same hand plays thirteen classroom games: close two fingers on a word, carry it, and let it go. I built it for an English teacher. Try it in your browser: there is nothing to install, and the camera picture never leaves your device.",
     features: [
       "Follows the left or right hand with a normal webcam, also when it moves too fast for the hand tracker alone",
       "Checks separate and joined letters with geometry only, and says why: \"It looks the other way. Turn it around.\"",
@@ -55,7 +55,7 @@ export const projects: PortfolioProject[] = [
       { file: "air-writing/correct.jpg", caption: "Every letter is clear — the word turns green and the stars fly." },
       { file: "air-writing/again.jpg", caption: "One wrong letter — the pupil wrote b instead of d, so only that letter is red." },
       { file: "air-writing/game.jpg", caption: "A classroom game — the hand carries the word \"apple\" to its topic." },
-      { file: "air-writing/games.jpg", caption: "The games — thirteen, made by my father for his own classes." },
+      { file: "air-writing/games.jpg", caption: "The games — thirteen, made by the teacher for his own classes." },
       { file: "air-writing/start.jpg", caption: "The start page — write in the air, or play games." }
     ],
     live: "https://air-writing-studio.vercel.app/",
