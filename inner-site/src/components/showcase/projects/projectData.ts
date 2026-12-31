@@ -88,6 +88,35 @@ export const projects: PortfolioProject[] = [
     repo: "https://github.com/eng-Islam-Mohamed/AsciiLive/tree/feat/rust-native-host"
   },
   {
+    id: "3d-phone-city",
+    name: "3D Phone City",
+    subtitle: "A phone shop you enter through the phone itself · Concept for M.Store",
+    category: "Web · 3D E-commerce",
+    description: "It starts like every new phone: you pull off the protective film. Then the phone opens, and you fall into a city at night, built on its circuit board, with the shop's tower in the middle. Each service becomes something you can see. Your old phone turns into light and the new one is built from it, and the 24-month guarantee is a tower with one floor for each month. I designed it as a concept for M.Store, a phone shop in Sidi Yahia, Algiers. The phone is a demonstration model, the prices are samples, and the order form sends nothing.",
+    features: [
+      "A protective film that follows the mouse or the finger, bends and peels off",
+      "The phone, the city, the towers and the map are all drawn by code: one 1.1 MB page with no 3D model files",
+      "Trade-in estimate: choose the old phone and its condition, and see what is left to pay",
+      "Liquid metal runs over the phone when the colour changes",
+      "Choose one of 58 wilayas, and a pulse of light travels there along copper lines",
+      "Sound effects made live by the browser, with no audio files",
+      "French and Arabic with a right-to-left layout, on phone and computer"
+    ],
+    tags: "Three.js · WebGL · GLSL shaders · GSAP · Web Audio · JavaScript",
+    screenshots: [
+      { file: "3d-phone-city/city.jpg", caption: "Inside the phone — a city on the circuit board, with the shop's tower under the charging coil." },
+      { file: "3d-phone-city/film.jpg", caption: "The first screen — pull the orange corner and the protective film peels off." },
+      { file: "3d-phone-city/inside.jpg", caption: "The phone opens — cameras, battery, charging coil and circuit board, each in its place." },
+      { file: "3d-phone-city/trade-in.jpg", caption: "Trade-in — the old phone turns into light, and the new one is built from it." },
+      { file: "3d-phone-city/colour.jpg", caption: "A new colour — liquid metal runs over the phone." },
+      { file: "3d-phone-city/guarantee.jpg", caption: "The guarantee — a tower of 24 floors, one for each month." },
+      { file: "3d-phone-city/delivery.jpg", caption: "Delivery — the light leaves Algiers and the chosen wilaya lights up." }
+    ],
+    live: "https://3d-phone-city.vercel.app/",
+    repo: "https://github.com/eng-Islam-Mohamed/3d-phone-city",
+    privateRepo: true
+  },
+  {
     id: "3d-dress-boutique",
     name: "3D Dress Boutique",
     subtitle: "An online shop where clothes move like real fabric · Concept for Nihad Mode",
